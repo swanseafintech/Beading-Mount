@@ -4,7 +4,7 @@ A 3D-printed hook that attaches to the metal measuring block of an AMS 200 lengt
 
 > **Status:** Prototype in use on the shop floor. Results below are from a small trial. See [Limitations](#limitations).
 
-![Test hook fitted to the AMS 200 measuring block](images/bead.jpeg) (images/bead2.jpeg) 
+![V1 Test hook fitted to the AMS 200 measuring block](images/bead.jpeg) ![V1 Test hook side view](images/bead2.jpeg)
 
 ---
 
